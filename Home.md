@@ -1,5 +1,5 @@
-Welcome to the StratosSound wiki!
+Welcome to the SonusStratos wiki!
 
-# StratosSound Design Documents
-* [MVP List](https://github.com/henry-pan/StratosSound/wiki/MVP-List)
-* [Schema](https://github.com/henry-pan/StratosSound/wiki/Schema)
+# SonusStratos Design Documents
+* [MVP List](https://github.com/henry-pan/SonusStratos/wiki/MVP-List)
+* [Schema](https://github.com/henry-pan/SonusStratos/wiki/Schema)
