@@ -13,7 +13,7 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-# Tracks
+# `tracks`
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
@@ -27,7 +27,7 @@
 * index on `uploader_id`
 * index on `[:title, :uploader_id], unique: true`
 
-# Comments
+# `comments`
 | column name       | data type | details                        |
 |-------------------|-----------|--------------------------------|
 | `id`              | integer   | not null, primary key          |
