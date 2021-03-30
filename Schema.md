@@ -1,5 +1,5 @@
 # Schema
-`users`
+# `users`
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
 | `id`              | integer   | not null, primary key     |
@@ -12,3 +12,31 @@
 * index on `username, unique: true`
 * index on `email, unique: true`
 * index on `session_token, unique: true`
+
+# Tracks
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `title`           | string    | not null, indexed              |
+| `description`     | text      | optional                       |
+| `uploader_id`     | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+* `uploader_id` references `users`
+* index on `title`
+* index on `uploader_id`
+* index on `[:title, :uploader_id], unique: true`
+
+# Comments
+| column name       | data type | details                        |
+|-------------------|-----------|--------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `comment_body`    | text      | not null                       |
+| `commenter_id`    | integer   | not null, indexed, foreign key |
+| `track_id`        | integer   | not null, indexed, foreign key |
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
+* `commenter_id` references `users`
+* `track_id` references `tracks`
+* index on `commenter_id`
+* index on `track_id`
