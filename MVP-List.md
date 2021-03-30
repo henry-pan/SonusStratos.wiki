@@ -1,5 +1,5 @@
 # MVP List
-StratosSound is a audio sharing application that allows users to post audio files and listen to audio files posted by other users.
+SonusStratos is a audio sharing application that allows users to post audio files and listen to audio files posted by other users.
 
 ### 1. Hosting on Heroku
 * The application will be hosted on Heroku.
