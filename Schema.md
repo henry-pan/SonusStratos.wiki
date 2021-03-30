@@ -19,6 +19,7 @@
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null, indexed              |
 | `description`     | text      | optional                       |
+| `plays`           | integer   | not null, default: 0           |
 | `uploader_id`     | integer   | not null, indexed, foreign key |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
