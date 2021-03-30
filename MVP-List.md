@@ -6,7 +6,7 @@ StratosSound is a audio sharing application that allows users to post audio file
 ### 2. User Authentication
 * Users can create accounts, log in, and log out.
 * Users can optionally use the demo login account to try the site.
-* Users cannot use certain features without logging in.
+* Users cannot use certain features without logging in (uploading, editing, commenting).
 ### 3. Song CRUD
 * Users can upload (create), view/listen (read), edit (update), and delete (delete) songs.
 * When editing: users who are logged in can change details such as title, description, tags, as well as album pictures on their own uploads.
@@ -15,8 +15,9 @@ StratosSound is a audio sharing application that allows users to post audio file
 ### 5. Comments
 * Users who are logged in can leave comments on a song.
 * Users can edit or delete their own comments.
-* Users can delete comments left on their song.
+* Users can delete comments that others have left on their song.
 ### 6. User Pages
 * Users who are logged in will be able to access a profile page containing all their uploaded songs.
+* Users who are logged in can edit their profile page, such as changing profile pictures or editing their bio.
 ### 7. Production README
 * A README of production quality will be posted in the root directory of the repository.
