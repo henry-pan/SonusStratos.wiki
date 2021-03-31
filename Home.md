@@ -3,3 +3,4 @@ Welcome to the SonusStratos wiki!
 # SonusStratos Design Documents
 * [MVP List](https://github.com/henry-pan/SonusStratos/wiki/MVP-List)
 * [Schema](https://github.com/henry-pan/SonusStratos/wiki/Schema)
+* [Sample State](https://github.com/henry-pan/SonusStratos/wiki/Sample-State)
