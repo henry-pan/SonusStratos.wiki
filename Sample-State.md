@@ -17,14 +17,16 @@
         title: "Salvation Through Obliteration",
         description: "Final boss theme of Gate of Providence!",
         plays: 246,
-        uploader_id: 1
+        uploader_id: 1,
+        commentIds: [1, 2]
       }, 
       4: {
         id: 4,
         title: "Chaos Dreamer",
         description: "Final stage theme in Dreamshot Dissonance",
         plays: 177,
-        uploader_id: 2
+        uploader_id: 2,
+        commentIds: []
       }
     },
     comments: {
