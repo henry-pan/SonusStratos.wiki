@@ -32,7 +32,7 @@
     comments: {
       1: {
         id: 1,
-        comment_body: "This boss battle was intense!",
+        commentBody: "This boss battle was intense!",
         commenterId: 2,
         trackId: 1
       },
