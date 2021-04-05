@@ -18,6 +18,5 @@
 * `PATCH /api/tracks/:id` - update track info
 
 ### `comments`
-* `GET /api/tracks/:id/comments` - get all comments on the track
 * `POST /api/tracks/:id/comments` - post comment
 * `DELETE /api/tracks/:id/comments/:commentId` - delete comment
